@@ -1,6 +1,6 @@
 {
   "name": "nullask-mask",
-  "version": "0.1.0",
+  "version": "0.10.0",
   "description": "Replace the real names, sizes and wallets in a prompt with code names, then put them back in the reply.",
   "license": "Apache-2.0",
   "homepage": "https://github.com/nullask/nullask-mask#readme",
