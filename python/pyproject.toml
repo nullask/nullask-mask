@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nullask-mask"
+version = "0.10.0"
+description = "Replace the real names, sizes and wallets in a prompt with code names, then put them back in the reply."
+license = "Apache-2.0"
+requires-python = ">=3.10"
+authors = [{ name = "Nullask" }]
+dependencies = ["nullask-leak @ git+https://github.com/nullask/nullask-leak@v0.10.1#subdirectory=python"]
+urls = { Repository = "https://github.com/nullask/nullask-mask" }
+
+[tool.setuptools]
+packages = ["nullask_mask"]
+
+[tool.setuptools.package-data]
+nullask_mask = ["py.typed"]
