@@ -1,0 +1,38 @@
+{
+  "name": "nullask-mask",
+  "version": "0.1.0",
+  "description": "Replace the real names, sizes and wallets in a prompt with code names, then put them back in the reply.",
+  "license": "Apache-2.0",
+  "homepage": "https://github.com/nullask/nullask-mask#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nullask/nullask-mask.git"
+  },
+  "bugs": "https://github.com/nullask/nullask-mask/issues",
+  "author": "Nullask",
+  "type": "module",
+  "exports": "./src/index.js",
+  "bin": {
+    "nullask-mask": "src/cli.js"
+  },
+  "files": [
+    "src"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": [
+    "nullask",
+    "ai-agents",
+    "privacy",
+    "prompt-masking",
+    "redaction"
+  ],
+  "dependencies": {
+    "nullask-leak": "github:nullask/nullask-leak#v0.1.0"
+  },
+  "packageManager": "pnpm@12.16.1"
+}
