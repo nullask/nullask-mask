@@ -20,9 +20,14 @@ Only your user account can read the key file. Delete it when you have the reply.
 
 ## Use it in code
 
-```sh
-npm install github:nullask/nullask-mask
-```
+| Language | Install |
+|---|---|
+| JavaScript, TypeScript | `npm install github:nullask/nullask-mask` |
+| Python | `pip install "nullask-mask @ git+https://github.com/nullask/nullask-mask@v0.10.0#subdirectory=python"` |
+| Go | `go get github.com/nullask/nullask-mask/go@v0.10.0` |
+| Rust | `cargo add nullask-mask --git https://github.com/nullask/nullask-mask --tag v0.10.0` |
+
+JavaScript and TypeScript:
 
 ```js
 import { mask, unmask } from "nullask-mask";
@@ -31,6 +36,38 @@ const { masked, key } = mask("Sell 40,000 USDC for ETH.");
 const reply = await askYourModel(masked);
 console.log(unmask(reply, key));
 ```
+
+Python:
+
+```python
+from nullask_mask import mask, unmask
+
+masked, key = mask("Sell 40,000 USDC for ETH.")
+reply = ask_your_model(masked)
+print(unmask(reply, key))
+```
+
+Go:
+
+```go
+import mask "github.com/nullask/nullask-mask/go"
+
+masked, key := mask.Mask("Sell 40,000 USDC for ETH.")
+reply := askYourModel(masked)
+fmt.Println(mask.Unmask(reply, key))
+```
+
+Rust:
+
+```rust
+use nullask_mask::{mask, unmask};
+
+let (masked, key) = mask("Sell 40,000 USDC for ETH.");
+let reply = ask_your_model(&masked);
+println!("{}", unmask(&reply, &key));
+```
+
+All languages give the same code names. They use the same test file, `vectors.json`.
 
 ## Limits
 
