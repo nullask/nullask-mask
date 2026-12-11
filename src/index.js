@@ -17,7 +17,9 @@ export function mask(text) {
       names.set(id, code);
       key.push({ code, value: s.value });
     }
-    masked += text.slice(at, s.start) + code;
+    masked += text.slice(at, s.start);
+    if (/\w/.test(masked.at(-1) ?? "")) masked += " "; // "12ETH" must not become one word
+    masked += code;
     at = s.end;
   }
   return { masked: masked + text.slice(at), key };

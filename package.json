@@ -11,7 +11,12 @@
   "bugs": "https://github.com/nullask/nullask-mask/issues",
   "author": "Nullask",
   "type": "module",
-  "exports": "./src/index.js",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "default": "./src/index.js"
+    }
+  },
   "bin": {
     "nullask-mask": "src/cli.js"
   },
@@ -32,7 +37,8 @@
     "redaction"
   ],
   "dependencies": {
-    "nullask-leak": "github:nullask/nullask-leak#v0.1.0"
+    "nullask-leak": "github:nullask/nullask-leak#v0.10.1"
   },
-  "packageManager": "pnpm@12.16.1"
+  "packageManager": "pnpm@12.16.1",
+  "types": "./src/index.d.ts"
 }
